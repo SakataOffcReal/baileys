@@ -118,10 +118,10 @@ Example usage:
     await sock.sendMessage(m.chat, {
       text: "Sakata #1"
     }, {
-      participant: true
+      noSelfSync: true
     });
 
-The `ptcp: true` option provides additional participant-related message handling in compatible package versions.
+The `noSelfSync: true` option provides additional participant-related message handling in compatible package versions.
 
 ---
 
