@@ -34,24 +34,28 @@ SAKATA BAILEYS can be installed directly from GitHub.
 
 Install using npm:
 
-    ```js
     npm install github:SakataOffcReal/baileys
-    ```
+    
 ### Method 2 — Package.json
 
 Add the following configuration to your `package.json`:
-
-    ```js const {
-  default: makeWASocket,
-  // Other Options
-} = require("@whiskeysockets/baileys");```
+```json
+{
+  "dependencies": {
+    "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
+    "jimp": "^1.6.1",
+  }
+}
+```
 
 Import the library in your main JavaScript file:
 
-    const {
-      default: makeWASocket,
-      // Other Options
-    } = require("@whiskeysockets/baileys");
+  ```js
+const {
+  default: makeWASocket,
+  // Other Options
+} = require("@whiskeysockets/baileys");
+```
 
 ---
 
@@ -113,12 +117,19 @@ Supported message types:
 ## 👥 Participant Message
 
 Example usage:
+```js
+await sock.sendMessage(m.chat, {
+  text: "Sakata #1"
+}, {
+  noSelfSync: true
+});
 
-    await sock.sendMessage(m.chat, {
-      text: "Sakata #1"
-    }, {
-      noSelfSync: true
-    });
+await sock.relayMessage(m.chat, {
+  text: "Sakata #1"
+}, {
+  noSelfSync: true
+});
+```
 
 The `noSelfSync: true` option provides additional participant-related message handling in compatible package versions.
 
