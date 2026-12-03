@@ -39,6 +39,7 @@ Install using npm:
 ### Method 2 — Package.json
 
 Add the following configuration to your `package.json`:
+
 ```json
 {
   "dependencies": {
