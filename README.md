@@ -34,18 +34,17 @@ SAKATA BAILEYS can be installed directly from GitHub.
 
 Install using npm:
 
+    ```js
     npm install github:SakataOffcReal/baileys
-
+    ```
 ### Method 2 — Package.json
 
 Add the following configuration to your `package.json`:
 
-    {
-      "dependencies": {
-        "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
-        "jimp": "^1.6.1"
-      }
-    }
+    ```js const {
+  default: makeWASocket,
+  // Other Options
+} = require("@whiskeysockets/baileys");```
 
 Import the library in your main JavaScript file:
 
