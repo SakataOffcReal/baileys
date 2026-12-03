@@ -42,10 +42,10 @@ Add the following configuration to your `package.json`:
 
 ```json
 {
-  "dependencies": {
-    "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
-    "jimp": "^1.6.1",
-  }
+  "dependencies": {
+    "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
+    "jimp": "^1.6.1"
+  }
 }
 ```
 
